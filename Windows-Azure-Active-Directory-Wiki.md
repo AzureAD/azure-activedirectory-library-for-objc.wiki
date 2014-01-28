@@ -1,6 +1,3 @@
-#Windows Azure Active Directory Wiki
-
-
 This package will give you with a quick and easy way to set up your first iOS app that's integrated with Windows Azure Active Directory. The sample apps included in download are designed to run on any platform. It also provides libraries so you can build your own node.js REST API with Client Credential flow to protect endpoints.
 
 By the end of these walkthroughs, you should be able to build a running HTTP server with the following features:
