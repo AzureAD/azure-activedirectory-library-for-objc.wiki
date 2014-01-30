@@ -40,7 +40,7 @@ The application is in the /node-server directory. For setup instructions please 
 
 ### 4. Register your appication with Windows Azure Active Directory
 
-You will need to register your REST API server with your Windows Azure Active directory tenant in order for the application to work. Please follow the steps outlined [in the walkthrough here] to register your server.
+You will need to register your REST API server with your Windows Azure Active directory tenant in order for the application to work. Please follow the steps outlined [in the walkthrough here](https://github.com/WindowsAzureAD/Azure-AD-TODO-Server-Sample-For-Node/wiki/Setup-Windows-Azure-AD) to register your server.
 
 ### 5. Configure your iOS Task Application 
 
