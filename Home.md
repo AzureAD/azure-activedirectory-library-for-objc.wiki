@@ -30,7 +30,7 @@ The sample is located under the /Samples folder and is called "iOS Task Applicat
 
 You can click on the ```Windows Azure Active Directory iOS Sample App.xcodeproj``` file to launch the application.
 	
-### 3. Download and run the sample TOOD REST API server
+### 3. Download and run the sample TODO REST API server
 
 You can grab the TODO server by doing the following:
 
