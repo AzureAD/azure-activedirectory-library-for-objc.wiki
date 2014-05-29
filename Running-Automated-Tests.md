@@ -18,3 +18,6 @@ A quick way to run all tests is to press Command-U, which is equivalent to Produ
 2. Select MyTestiOSApp as a target from the targets drop down.
 3. Click on the "Show test navigator" icon on the navigation pane on the left.
 3. Select MyTestiOSAppTests and proceed the same way as the unit tests. You can run the E2E tests on real device too.
+
+# Pointing the E2E tests to your own server/tenant
+The test data for E2E tests is controlled by the file Samples/MyTestiOSApp/MyTestiOSApp/TestData.plist. Feel free to edit this file to point to your own server with your own username and password, if you would like to make sure that your server-side setup is working.
