@@ -17,4 +17,4 @@ A quick way to run all tests is to press Command-U, which is equivalent to Produ
 1. Open the ADAL project in Xcode
 2. Select MyTestiOSApp as a target from the targets drop down.
 3. Click on the "Show test navigator" icon on the navigation pane on the left.
-3. Select MyTestiOSAppTests and proceed the same way as the unit tests.
+3. Select MyTestiOSAppTests and proceed the same way as the unit tests. You can run the E2E tests on real device too.
