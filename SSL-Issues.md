@@ -2,7 +2,7 @@
 
 > __Help, I'm seeing error -1200 "An SSL error has occurred and a secure connection to the server cannot be made."__
 
-This error is coming from Apple's networking library. A full list of NSURL error codes can be found in NSURLError.h in the macOS and iOS SDKs. This specific error occurs when the server itself, or something in between the client and server is trying to intercept a connection to the server is using an invalid certificate. The userInfo dictionary in the error will contain more detailed information on what server specifically is 
+This error is coming from Apple's networking library. A full list of NSURL error codes can be found in NSURLError.h in the macOS and iOS SDKs. This specific error occurs when the server itself, or something in between the client and server is trying to intercept a connection to the server is using an invalid certificate. The `NSURLErrorFailingURLErrorKey` in the `userInfo` dictionary of the error object will tell you what server is failing the SSL check.
 
 ## Evaluating the Server's SSL Certificate ##
 
