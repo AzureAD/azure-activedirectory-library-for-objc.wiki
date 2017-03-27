@@ -9,7 +9,7 @@
 
 [Keychain Error -25243](http://stackoverflow.com/questions/32521104/cannot-add-a-new-item-in-the-keychain-error-code-25243-in-adal-ios)
 
-[A Different User Was Authenticated](http://stackoverflow.com/questions/26694432/adal-ios-different-user-was-authenticated-expected-useramydomain-com-actual)
+[A Different User Was Authenticated (Answer updated)](http://stackoverflow.com/questions/26694432/adal-ios-different-user-was-authenticated-expected-useramydomain-com-actual)
 
 ## Diagnostics
 
