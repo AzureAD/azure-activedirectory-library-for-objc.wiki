@@ -2,7 +2,7 @@ In Azure Authenticator app,
 
 1) Click the hamburger menu
 
-![](https://dl.dropboxusercontent.com/u/10872007/IMG_0009.PNG)
+![](https://dl.dropboxusercontent.com/u/k2h08em940uua87/IMG_0009.PNG)
 
 2) Help & feedback
 
