@@ -1,4 +1,4 @@
-In Azure Authenticator app,
+In Microsoft Authenticator app,
 
 1) Click the hamburger menu
 
