@@ -13,4 +13,4 @@
 
 ## Diagnostics
 
-[[How to Collect Logs from Microsoft Authenticator|Instructions-on-Collecting-Azure-Authenticator-Logs]]
+[[How to Collect Logs from Microsoft Authenticator|Instructions-on-Collecting-Microsoft-Authenticator-Logs]]
