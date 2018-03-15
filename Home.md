@@ -1,8 +1,7 @@
-## Quick Starts and Samples
+The wiki is intended to document common patterns, error handling and debugging, functionality (e.g. logging, telemetry), and active bugs.  
 
-[Integrate Azure AD into an iOS App (Microsoft Docs)](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-ios)
+If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  Looking for more help with the Microsoft Graph API, https://graph.microsoft.io. 
 
-[Azure AD iOS Sample App (GitHub)](https://github.com/Azure-Samples/active-directory-ios)
 
 ## Common Problems
 [[SSL Issues (NSURLError -1200)|SSL-issues]]
