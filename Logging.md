@@ -1,4 +1,4 @@
-#Logs
+# Logs
 
 ADAL relies heavily on logging to diagnose issues. It is highly recommended that you set
 an ADAL logging callback and provide a way for users to submit logs when they are having

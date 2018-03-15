@@ -1,4 +1,4 @@
-#Cocoapods
+# Cocoapods
 
 You can use CocoaPods to remain up to date with ADAL within a specific major version. Include the following line in your podfile:
 
