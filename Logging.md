@@ -43,16 +43,16 @@ reliable place to retrieve them is from ADAL logging.
 
 #### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 
-By default, ADAL telemetry does not capture or log any PII or OII. The library allows app developers to turn this on through a setter in the Logger class. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
+By default, ADAL telemetry does not capture or log any PII or OII. The library allows app developers to turn this on through a setter in the ADLogger class. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
 
-```
-// By default, the `Logger` does not capture any PII or OII
+```Objective-C
+// By default, the `ADLogger` does not capture any PII or OII
 
 // PII or OII will be logged
-Logger.getInstance().setEnablePII(true);
+[ADLogger setPiiEnabled: TRUE]
 
 // PII or OII will NOT be logged
-Logger.getInstance().setEnablePII(false);
+[ADLogger setPiiEnabled: FALSE]
 ```
 
 
