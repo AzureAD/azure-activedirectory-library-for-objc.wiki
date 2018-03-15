@@ -1,4 +1,4 @@
-#Errors and Common Problems
+# Errors and Common Problems
 
 ## ADAuthenticationError
 
