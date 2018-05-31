@@ -10,6 +10,8 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 
 [A Different User Was Authenticated [Answer updated!]](http://stackoverflow.com/questions/26694432/adal-ios-different-user-was-authenticated-expected-useramydomain-com-actual)
 
+[iOS 11.3.x and 11.4.x network connection lost issues] (https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/iOS-11.3-11.4-issues-(network-connection-lost)
+
 ## Diagnostics
 
 [[How to Collect Logs from Microsoft Authenticator|Instructions-on-Collecting-Microsoft-Authenticator-Logs]]
