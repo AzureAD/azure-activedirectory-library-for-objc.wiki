@@ -35,3 +35,5 @@ iOS 9 added App Transport Security (ATS). ATS restricts apps from accessing the 
 [Keychain Error -25243](http://stackoverflow.com/questions/32521104/cannot-add-a-new-item-in-the-keychain-error-code-25243-in-adal-ios)
 
 [A Different User Was Authenticated [Answer updated!]](http://stackoverflow.com/questions/26694432/adal-ios-different-user-was-authenticated-expected-useramydomain-com-actual)
+
+[iOS 11.3.x and iOS 11.4.x network connection lost issues](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/iOS-11.3-and-11.4-issues-(network-connection-lost))
