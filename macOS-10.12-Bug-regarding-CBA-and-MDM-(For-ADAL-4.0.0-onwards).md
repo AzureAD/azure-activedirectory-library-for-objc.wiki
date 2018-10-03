@@ -40,5 +40,5 @@ Workaround 2: developer set the app to allow arbitrary loads in Info.plist
 ```
 
 > Note that the macOS system bugs on this page are only for macOS 10.12 (Sierra). 
-We have found no issue for the rest of the macOS version supported: macOS 10.11 (El Capitan), macOS 10.13 (High Sierra), macOS 10.14 (Mojave)
+We have found no issue for the rest of the macOS versions supported: macOS 10.11 (El Capitan), macOS 10.13 (High Sierra), macOS 10.14 (Mojave)
  
