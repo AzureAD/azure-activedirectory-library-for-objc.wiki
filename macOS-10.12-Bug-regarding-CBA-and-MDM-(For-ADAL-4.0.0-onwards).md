@@ -6,7 +6,7 @@ Following is the affected flows with some workarounds.
 ## Certificate Based Authentication
  For Certificate Based Authentication (CBA) flow, once user chooses the certificate from cert picker, macOS system will pop up the following keychain access prompt:
 
-![](https://www.dropbox.com/s/jkhu5lrmm3um014/keychain_prompt.png?raw=1)
+![](https://www.dropbox.com/s/zcqb8en3o1xi2c3/keychain_prompt_cba.png?raw=1)
 
 It is a known system bug that "Always Allow" will lead to authentication failure, while "Allow" works as expected.
 
@@ -20,6 +20,7 @@ Workaround 2: user manually add the following process to certificate's ACL.
 
 ## MDM
 For MDM users, the following keychain access prompt may be shown by system during authentication process:
+![](https://www.dropbox.com/s/7i28vka93rjmod8/keychain_prompt_mdm.png?raw=1)
 
 Similar to the CBA issue, "Always Allow" will lead to authentication failure, while "Allow" works as expected.
 
