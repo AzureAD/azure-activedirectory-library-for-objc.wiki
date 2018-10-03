@@ -12,6 +12,8 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 
 [iOS 11.3.x and iOS 11.4.x network connection lost issues](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/iOS-11.3-and-11.4-issues-(network-connection-lost))
 
+[macOS 10.12 Bug regarding CBA and MDM (For ADAL 4.0.0 onwards)](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/macOS-10.12-Bug-regarding-CBA-and-MDM-(For-ADAL-4.0.0-onwards))
+
 ## Diagnostics
 
 [[How to Collect Logs from Microsoft Authenticator|Instructions-on-Collecting-Microsoft-Authenticator-Logs]]
