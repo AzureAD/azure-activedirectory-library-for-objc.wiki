@@ -8,7 +8,7 @@ Following are affected flows with suggested workarounds.
 
 ![](https://www.dropbox.com/s/zcqb8en3o1xi2c3/keychain_prompt_cba.png?raw=1)
 
-It is a known system bug that "Always Allow" will lead to authentication failure, with either a connection lost error(-1005) or SSL error(-1200). 
+It is a known system bug that "Always Allow" will lead to authentication failure, with either a connection lost error(-1005) or SSL error(-1200) in `NSURLErrorDomain`. 
 
 ```
 Workaround 1: user clicks "Allow" instead of "Always Allow"
