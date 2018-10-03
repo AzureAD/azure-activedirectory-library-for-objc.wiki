@@ -20,6 +20,7 @@ Workaround 2: user manually add the following process to certificate's ACL.
 
 ## MDM
 For MDM users, the following keychain access prompt may be shown by system during authentication process:
+
 ![](https://www.dropbox.com/s/7i28vka93rjmod8/keychain_prompt_mdm.png?raw=1)
 
 Similar to the CBA issue, "Always Allow" will lead to authentication failure, while "Allow" works as expected.
