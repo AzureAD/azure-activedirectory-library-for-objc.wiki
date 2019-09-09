@@ -39,6 +39,7 @@ ADAL uses –canOpenURL: to check if the broker is installed on the device. in i
 <key>LSApplicationQueriesSchemes</key>
 <array>
      <string>msauth</string>
+     <string>msauthv3</string>
 </array>
 ````
 
@@ -55,3 +56,7 @@ This Redirect URI needs to be registered on the app portal as a valid redirect U
 ```
 msauth://code/<broker-redirect-uri-in-url-encoded-form>
 ex: msauth://code/x-msauth-mytestiosapp%3A%2F%2Fcom.microsoft.mytestiosapp
+
+## Additional iOS 13 considerations:
+
+[ADAL is not able to complete brokered authentication on iOS 13](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/ADAL-is-not-able-to-complete-brokered-authentication-on-iOS-13)
