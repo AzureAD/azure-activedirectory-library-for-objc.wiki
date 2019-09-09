@@ -56,6 +56,7 @@ This Redirect URI needs to be registered on the app portal as a valid redirect U
 ```
 msauth://code/<broker-redirect-uri-in-url-encoded-form>
 ex: msauth://code/x-msauth-mytestiosapp%3A%2F%2Fcom.microsoft.mytestiosapp
+```
 
 ## Additional iOS 13 considerations:
 
