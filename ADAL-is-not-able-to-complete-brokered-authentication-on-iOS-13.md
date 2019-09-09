@@ -13,8 +13,7 @@ In order to mitigate this, we released two new ADAL versions:
 - [ADAL 4.0.2](https://github.com/AzureAD/azure-activedirectory-library-for-objc/releases/tag/4.0.2)
 
 ### Your app is impacted if:
-1. Your app is leveraging iOS broker, AND you're building with Xcode 11
-In that case you need to use latest ADAL releases to be able to complete authentication successfully.
+1. Your app is leveraging iOS broker, AND you're building with Xcode 11. In that case you need to use latest ADAL releases to be able to complete authentication successfully.
 
 ### Your app is NOT impacted if:
 1. Your app is not using iOS broker, OR
@@ -22,5 +21,18 @@ In that case you need to use latest ADAL releases to be able to complete authent
 3. Your app is distributed by Microsoft (signed by Microsoft developer distribution profile). 
 
 When using latest ADAL SDKs, you need to ensure that you have the latest Authenticator app installed. Authenticator app with a version 6.3.19 or later is supported. 
+
+Note, when updating to this release, make sure you update your LSApplicationQueriesSchemes in the Info.plist. 
+New value should be:
+
+```
+<key>LSApplicationQueriesSchemes</key>
+<array>
+     <string>msauth</string>
+     <string>msauthv3</string>
+</array>
+```
+
+This is necessary to detect the presence of the latest Authenticator app on device that supports iOS 13. 
 
 Please open [a Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-objc/issues) if you have additional questions or seeing any issues. 
