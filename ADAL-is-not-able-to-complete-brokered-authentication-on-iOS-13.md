@@ -20,9 +20,11 @@ In order to mitigate this, we released two new ADAL versions:
 2. Your app is being built with Xcode 11, OR
 3. Your app is distributed by Microsoft (signed by Microsoft developer distribution profile). 
 
-When using latest ADAL SDKs, you need to ensure that you have the latest Authenticator app installed. Authenticator app with a version 6.3.19 or later is supported. 
+### Additional considerations:
 
-Note, when updating to this release, make sure you update your LSApplicationQueriesSchemes in the Info.plist. 
+1. When using latest ADAL SDKs, you need to ensure that you have the latest Authenticator app installed. Authenticator app with a version 6.3.19 or later is supported. 
+
+2. When updating to this release, make sure you update your LSApplicationQueriesSchemes in the Info.plist. 
 New value should be:
 
 ```
