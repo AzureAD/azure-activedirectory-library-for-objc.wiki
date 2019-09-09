@@ -2,7 +2,7 @@ If your app requires conditional access or certificate authentication support, y
 
 ADAL is then responsible for handling requests and responses between your application and the Azure Authenticator app.
 
-However, on iOS 13, Apple made a breaking API change, and removed application's ability to read source application. See notes from Apple [here](https://developer.apple.com/documentation/uikit/uiapplicationopenurloptionssourceapplicationkey?language=objc). 
+However, on iOS 13, Apple made a breaking API change, and removed application's ability to read source application when receiving a response from an external application through custom URL schemes. See notes from Apple [here](https://developer.apple.com/documentation/uikit/uiapplicationopenurloptionssourceapplicationkey?language=objc). 
 
 > If the request originated from another app belonging to your team, UIKit sets the value of this key to the ID of that app. If the team identifier of the originating app is different than the team identifier of the current app, the value of the key is nil.
 
