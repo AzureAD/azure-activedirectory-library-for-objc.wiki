@@ -14,7 +14,7 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 
 [macOS 10.12 Bug regarding CBA and MDM (For ADAL 4.0.0 onwards)](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/macOS-10.12-Bug-regarding-CBA-and-MDM-(For-ADAL-4.0.0-onwards))
 
-[ADAL is not able to complete brokered authentication on iOS 13](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/ADAL-is-not-able-to-complete-brokered-authentication-on-iOS-13)
+[ADAL doesn't work on iOS 13](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/ADAL-is-not-able-to-complete-brokered-authentication-on-iOS-13)
 
 ## Diagnostics
 
