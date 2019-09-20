@@ -37,4 +37,25 @@ New value should be:
 
 This is necessary to detect the presence of the latest Authenticator app on device that supports iOS 13. 
 
+3. **If you adopted UISceneDelegate, you must also add an ADAL callback into the `scene:openURLContexts:` method**.
+
+This is needed so that ADAL can get a response from the Microsoft Authenticator application. 
+
+For example:
+
+```objc
+ - (void)scene:(UIScene *)scene openURLContexts:(NSSet<UIOpenURLContext *> *)URLContexts
+ {
+     UIOpenURLContext *context = URLContexts.anyObject;
+     NSURL *url = context.URL;
+     NSString *sourceApplication = context.options.sourceApplication;
+     
+     [ADAuthenticationContext handleADALResponse:url sourceApplication:sourceApplication];
+ }
+```
+
+If you're not using UISceneDelegate functionality yet, you can ignore this step. 
+
+4. If you support multi-window scenarios, you need to provide a parent controller to all ADAL interactive requests. It can be set when configuring your ADAuthenticationContext: https://github.com/AzureAD/azure-activedirectory-library-for-objc/blob/master/ADAL/src/public/ADAuthenticationContext.h#L276. This is necessary to determine correct window for the authentication dialog when working in multi window applications. 
+
 Please open [a Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-objc/issues) if you have additional questions or seeing any issues. 
