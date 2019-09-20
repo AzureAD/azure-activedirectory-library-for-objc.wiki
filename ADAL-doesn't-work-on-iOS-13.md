@@ -13,7 +13,8 @@ In order to mitigate this, we released two new ADAL versions:
 - [ADAL 4.0.2](https://github.com/AzureAD/azure-activedirectory-library-for-objc/releases/tag/4.0.2)
 
 ### Your app is impacted if:
-1. Your app is leveraging iOS broker, AND you're building with Xcode 11. In that case you need to use latest ADAL releases to be able to complete authentication successfully.
+1. Your app is leveraging iOS broker, AND you're building with Xcode 11. In that case you need to use latest ADAL releases to be able to complete authentication successfully, OR
+2. Your app uses multi-window features. 
 
 ### Your app is NOT impacted if:
 1. Your app is not using iOS broker, OR
