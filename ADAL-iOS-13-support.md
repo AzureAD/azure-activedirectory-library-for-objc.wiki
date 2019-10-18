@@ -18,7 +18,7 @@ In order to mitigate this, we released two new ADAL versions:
 
 ### Your app is NOT impacted if:
 1. Your app is not using iOS broker, OR
-2. Your app is being built with Xcode 11, OR
+2. Your app is not being built with Xcode 11, OR
 3. Your app is distributed by Microsoft (signed by Microsoft developer distribution profile). 
 
 ### Additional considerations:
