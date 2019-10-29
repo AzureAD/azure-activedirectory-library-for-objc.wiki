@@ -28,3 +28,4 @@
 ### Other resources
 - [Code Sample](https://docs.microsoft.com/azure/active-directory/active-directory-devquickstarts-objc)
 - [Azure AD Developer guide](https://aka.ms/aaddev)
+- [Common System Errors](https://github.com/AzureAD/azure-activedirectory-library-for-objc/wiki/Common-System-Errors)
