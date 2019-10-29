@@ -5,8 +5,8 @@ Here we create a page to list some common system errors we have seen (the list i
  
 | ErrorDomain             | ErrorCode | Reason                                                       |
 | ----------------------- | --------- | ------------------------------------------------------------ |
-| kCFErrorDomainCFNetwork | 310       | A connection could not be established to the HTTPS proxy. <br />It should be some issue with customer's proxy settings in iOS. |
-| kCFErrorDomainCFNetwork | 311       | The HTTPS proxy returned an unexpected status code. <br />It should be some issue with customer's proxy settings in iOS. |
-| kCFErrorDomainCFNetwork | 306       | A connection could not be established to the HTTP proxy.<br />It should be some issue with customer's proxy settings in iOS. |
+| kCFErrorDomainCFNetwork | 310       | A connection could not be established to the HTTPS proxy. <br />It should be some issue with customer's proxy settings in system. |
+| kCFErrorDomainCFNetwork | 311       | The HTTPS proxy returned an unexpected status code. <br />It should be some issue with customer's proxy settings in system. |
+| kCFErrorDomainCFNetwork | 306       | A connection could not be established to the HTTP proxy.<br />It should be some issue with customer's proxy settings in system. |
 | NSPOSIXErrorDomain      | -9858     | errSSLHandshakeFail. Most likely it the server SSL issue.    |
 
