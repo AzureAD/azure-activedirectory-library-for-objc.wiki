@@ -25,7 +25,7 @@ In order to mitigate this, we released two new ADAL versions:
 
 1. When using latest ADAL SDKs, you need to ensure that you have the latest Authenticator app installed. Authenticator app with a version 6.3.19 or later is supported. 
 
-2. When updating to this release, make sure you update your LSApplicationQueriesSchemes in the Info.plist. 
+2. When updating to this release, make sure you update your LSApplicationQueriesSchemes in the Info.plist of your application. 
 New value should be:
 
 ```
