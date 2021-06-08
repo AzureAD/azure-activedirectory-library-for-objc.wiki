@@ -2,20 +2,23 @@ In Microsoft Authenticator app,
 
 1) Click the hamburger menu
 
-![](https://www.dropbox.com/s/k2h08em940uua87/IMG_0009.PNG?raw=1)
+![](https://www.dropbox.com/s/zevun2rzot414b2/IMG_0033.PNG?dl=0)
 
 2) Click Help
 
-![](https://www.dropbox.com/s/672l872qx41v240/IMG_1593.jpg?raw=1)
+![](https://www.dropbox.com/s/9k1zec44xg8p1ra/IMG_0034.PNG?dl=0)
 
-3) Click Send Logs
+3) Click Send feedback
 
-![](https://www.dropbox.com/s/3wutzq0ia8uwga3/IMG_1594.jpg?raw=1)
+![](https://www.dropbox.com/s/a2hjhjq0zr1pe6s/IMG_0035.PNG?dl=0)
 
-4) Type in what is wrong and click Next
+4) Click in Having trouble?
 
-![](https://www.dropbox.com/s/ps792i5j5uoqyt5/IMG_1595.jpg?raw=1)
+![](https://www.dropbox.com/s/rl6ws9yjcacz7jb/IMG_0036.PNG?dl=0)
 
-5) Provide us the Incident ID
+5) Fill out your information and click send
 
 ![](https://www.dropbox.com/s/b0n8t6jiud1yr8h/IMG_1596.jpg?raw=1)
+
+6) Provide us the Incident ID
+
