@@ -2,19 +2,19 @@ In Microsoft Authenticator app,
 
 1) Click the hamburger menu
 
-![](https://www.dropbox.com/s/zevun2rzot414b2/IMG_0033.PNG?dl=0)
+![](https://www.dropbox.com/s/zevun2rzot414b2/IMG_0033.PNG?raw=1)
 
 2) Click Help
 
-![](https://www.dropbox.com/s/9k1zec44xg8p1ra/IMG_0034.PNG?dl=0)
+![](https://www.dropbox.com/s/9k1zec44xg8p1ra/IMG_0034.PNG?raw=1)
 
 3) Click Send feedback
 
-![](https://www.dropbox.com/s/a2hjhjq0zr1pe6s/IMG_0035.PNG?dl=0)
+![](https://www.dropbox.com/s/a2hjhjq0zr1pe6s/IMG_0035.PNG?raw=1)
 
 4) Click in Having trouble?
 
-![](https://www.dropbox.com/s/rl6ws9yjcacz7jb/IMG_0036.PNG?dl=0)
+![](https://www.dropbox.com/s/rl6ws9yjcacz7jb/IMG_0036.PNG?raw=1)
 
 5) Fill out your information and click send
 
